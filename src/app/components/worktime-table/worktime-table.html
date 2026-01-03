@@ -1,0 +1,23 @@
+<table class="worktime-table">
+  <thead>
+  <tr>
+    <th>Date</th>
+    <th>Start</th>
+    <th>End</th>
+    <th>Paused</th>
+    <th>Total Worked</th>
+  </tr>
+  </thead>
+
+  <tbody>
+    @for (entry of worktimeEntries; track entry.date) {
+      <tr>
+        <td>{{ entry.date | date:"fullDate" }}</td>
+        <td>{{ entry.startTime | date:"H:mm" }}</td>
+        <td>{{ entry.endTime | date:"H:mm" }}</td>
+        <td>{{ formatElapsed(entry.pausedTime) }}</td>
+        <td>{{ formatElapsed(entry.totalWorkHours) }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

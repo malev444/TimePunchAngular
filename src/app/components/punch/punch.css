@@ -1,0 +1,68 @@
+.btnPunch {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  gap: 20px;
+  margin: 40px;
+}
+
+.btnPunch button {
+  width: 100px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #3b3b3b; /* slightly lighter gray */
+  color: #f8f8f2; /* Monokai foreground */
+  border: 2px solid;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btnPunch button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(40%);
+}
+
+#btnStart {
+  border-color: #a6e22e;
+}
+
+#btnStart:hover:enabled {
+  background-color: #a6e22e;
+  color: #3b3b3b;
+}
+
+#btnPause {
+  border-color: #e6db74;
+}
+
+#btnPause:hover:enabled {
+  background-color: #e6db74;
+  color: #3b3b3b;
+}
+
+#btnStop {
+  border-color: #f92672;
+}
+
+#btnStop:hover:enabled {
+  background-color: #f92672;
+}
+
+.label {
+  color: #f8f8f2;
+  font-size: 1rem;
+  margin-left: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%; /* ensures label aligns right */
+}
+
+.lblTime {
+  display: flex;
+  color: #a6e22e;
+}

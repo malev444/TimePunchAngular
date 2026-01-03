@@ -1,0 +1,16 @@
+<div class="btnPunch">
+  <div class="row">
+    <button id="btnStart" [disabled]="!workdayState.isStartAvailable" (click)="start()">Start</button>
+    <time class="lblTime">{{ startTime | date:'medium' }}</time>
+  </div>
+  <div class="row">
+    <button id="btnPause" [disabled]="!workdayState.isPauseAvailable" (click)="togglePause()">
+      {{ workdayState.isPaused ? 'Resume' : 'Pause' }}
+    </button>
+    <time class="lblTime">{{ pausedTimeStr$ | async }}</time>
+  </div>
+  <div class="row">
+    <button id="btnStop" [disabled]="!workdayState.isEndAvailable" (click)="stop()">Stop</button>
+    <time class="lblTime">{{ endTime | date:'medium' }}</time>
+  </div>
+</div>

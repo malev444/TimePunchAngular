@@ -1,0 +1,22 @@
+.side-btn {
+  padding: 2px 0;
+  margin: 7px 0 0 0;
+  background: #3b3b3b; /* Monokai grey */
+  color: #f8f8f2;       /* Monokai text color */
+  border: none;
+  border-radius: 6px;
+
+  font-size: 2rem;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+/* Hover effect */
+.side-btn:hover {
+  background: #5a5a5a; /* lighter Monokai grey */
+}
+
+.sidebar {
+  background: #3b3b3b;
+}

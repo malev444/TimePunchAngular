@@ -1,0 +1,21 @@
+h1 {
+  width: 100%;
+  display: flex;
+  margin-block-start: 0;
+  margin-block-end: 0;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically if you add height */
+  padding: 1.5rem 0;
+  text-align: center;
+  color: #a6e22e;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  background: linear-gradient(
+    90deg,
+    #272822 0%,
+    #3e3d32 20%,
+    #49483e 40%,
+    #3e3d32 60%,
+    #272822 100%
+  );
+}
