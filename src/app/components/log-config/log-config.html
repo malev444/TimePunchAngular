@@ -1,0 +1,18 @@
+<div style="padding: 20px; font-family: sans-serif;">
+  <h2>Work Log</h2>
+
+  @if (!hasFile())
+  {
+    <button (click)="pick()">Select/Create Log File</button>
+  }
+
+  @if (hasFile())
+  {
+    <div>
+      <button (click)="write()">Write Log Entry</button>
+      <button (click)="read()">Read Log</button>
+
+      <pre>{{ content() }}</pre>
+    </div>
+  }
+</div>

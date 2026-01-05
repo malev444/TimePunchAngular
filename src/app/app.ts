@@ -4,6 +4,7 @@ import {Header} from './components/header/header';
 import {Sidebar} from './components/sidebar/sidebar';
 import {WorktimeTable} from './components/worktime-table/worktime-table';
 import {EmojiEndDay} from './components/emoji-end-day/emoji-end-day';
+import {LogConfig} from './components/log-config/log-config';
 
 @Component({
   selector: 'app-root',
@@ -12,7 +13,8 @@ import {EmojiEndDay} from './components/emoji-end-day/emoji-end-day';
     Header,
     Sidebar,
     WorktimeTable,
-    EmojiEndDay
+    EmojiEndDay,
+    LogConfig
   ],
   standalone: true,
   templateUrl: './app.html',
